@@ -16,7 +16,7 @@ e.preventDefault()
 
 try{
 
-await axios.post("http://localhost:5000/api/contact",form)
+await axios.post("https://portfolio-backend-1-2tnd.onrender.com/api/contact",form)
 
 toast.success("Message Sent Successfully!")
 
